@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Personal Website - Muhiban Fadlan Nursaid</title>
+
+  <style>
+    /* --- Style dasar untuk body --- */
+    body {
+      font-family: Arial, sans-serif; /* jenis font */
+      margin: 0; /* menghilangkan margin default */
+      background: #f9f9f9; /* warna background */
+      color: #333; /* warna teks */
+    }
+
+    /* --- Bagian Header dan Navigasi --- */
+    header {
+      background: #333; /* warna latar hitam keabu */
+      color: white; /* teks putih */
+      padding: 15px 20px; /* ruang dalam */
+      position: sticky; /* biar navbar tetap di atas saat scroll */
+      top: 0; /* posisinya menempel di atas */
+    }
+
+    /* Link navigasi */
+    nav a {
+      color: white;
+      margin: 0 15px;
+      text-decoration: none; /* hilangkan garis bawah */
+    }
+
+    /* Efek hover link */
+    nav a:hover {
+      text-decoration: underline;
+    }
+
+    /* --- Bagian Hero (halaman depan) --- */
+    .hero {
+      text-align: center; /* teks rata tengah */
+      padding: 60px 20px; /* ruang dalam */
+      background: #eee; /* warna abu terang */
+    }
+
+    /* Foto profil bulat */
+    .hero img {
+      width: 150px;
+      height: 150px;
+      border-radius: 50%; /* bikin gambar jadi lingkaran */
+    }
+
+    /* --- Bagian Section umum --- */
+    section {
+      padding: 40px 20px; /* ruang dalam */
+      max-width: 800px; /* lebar maksimal konten */
+      margin: auto; /* posisi ke tengah */
+    }
+
+    /* --- Grid untuk tentang diri sendiri --- */
+    .aboutme {
+      display: grid; /* gunakan grid layout */
+      grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+      /* otomatis menyesuaikan jumlah kolom */
+      gap: 20px; /* jarak antar card */
+    }
+
+    /* Kartu tentang diri sendiri */
+    .card {
+      background: white;
+      padding: 20px;
+      border-radius: 10px; /* sudut membulat */
+      box-shadow: 0 2px 5px rgba(0,0,0,0.1); /* bayangan halus */
+    }
+
+    /* --- Bagian Footer --- */
+    footer {
+      text-align: center;
+      padding: 20px;
+      background: #333;
+      color: white;
+    }
+  </style>
+</head>
+
+<body>
+
+  <!-- Bagian Header + Navigasi -->
+  <header>
+    <nav>
+      <a href="#home">Halaman Utama</a>
+      <a href="#about">Tentang</a>
+      <a href="#contact">Kontak</a>
+    </nav>
+  </header>
+
+  <!-- Bagian Hero (halaman depan) -->
+  <section class="hero" id="home">
+    <img src="black.png" alt="Foto Profil">
+    <h1>Muhiban Fadlan Nursaid</h1>
+    <p>Mahasiswa Ilmu Komputer Universitas Pendidikan Indonesia</p>
+  </section>
+
+  <!-- Bagian Tentang Saya -->
+  <section id="about">
+    <h2>Tentang Saya</h2>
+    <p>Saya adalah Mahasiswa Ilmu Komputer Universitas Pendidikan Indonesia 
+        yang tertarik pada dunia pemrogaman khususnya Game Developer</p>
+  </section>
+
+  <!-- Bagian Portfolio -->
+  <section id="aboutme">
+    <h2>Organisai</h2>
+    <div class="aboutme">
+      <!-- Kartu Proyek 1 -->
+      <div class="card">
+        <h3>BEM KEMAKOM</h3>
+        <p>Staff BEM KEMAKOM Divisi Komunikasi Teknologi dan Informasi</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="aboutme">
+    <h2>Hobi</h2>
+    <div class="aboutme">
+      <!-- Kartu Proyek 1 -->
+      <div class="card">
+        <h3>Olahraga</h3>
+        <p>Memiliki minat tinggi terhadap olahraga, baik olahraga tim ataupun individu.
+            Olahraga yang sangat diminati adalah Basket dan Futsal.
+        </p>
+      </div>
+
+      <div class="card">
+        <h3>Baca Buku</h3>
+        <p>Sangat menyukai buku Novel. 
+            Genre yang sangat disukai adalah genre petualangan dan misteri</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Bagian Kontak -->
+  <section id="contact">
+    <h2>Kontak</h2>
+    <p>Email: muhiban12@upi.edu</p>
+    <p>
+      <a href="#">LinkedIn</a> | <a href="#">GitHub</a> | <a href="#">Instagram</a>
+    </p>
+  </section>
+
+  <!-- Bagian Footer -->
+  <footer>
+    <p>© 2025 Muhiban Fadlan Nursaid. All Rights Reserved.</p>
+  </footer>
+
+</body>
+</html>
